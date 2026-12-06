@@ -1,0 +1,27 @@
+@model IEnumerable<CarInsurance.Models.Insuree>
+@{
+    ViewBag.Title = "Admin - Quotes";
+}
+
+<h2>Insurance Quotes</h2>
+<table class="table table-striped table-bordered table-hover">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.FirstName)</th>
+            <th>@Html.DisplayNameFor(model => model.LastName)</th>
+            <th>@Html.DisplayNameFor(model => model.EmailAddress)</th>
+            <th>@Html.DisplayNameFor(model => model.Quote)</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var insuree in Model)
+    {
+        <tr>
+            <td>@Html.DisplayFor(modelItem => insuree.FirstName)</td>
+            <td>@Html.DisplayFor(modelItem => insuree.LastName)</td>
+            <td>@Html.DisplayFor(modelItem => insuree.EmailAddress)</td>
+            <td>@insuree.Quote.ToString("C")</td>
+        </tr>
+    }
+    </tbody>
+</table>
