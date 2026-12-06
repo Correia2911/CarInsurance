@@ -26,4 +26,6 @@ The Admin page displays every saved quote with the customer's first name, last n
 
 ## Running the Application
 
-Open `CarInsurance.sln` in Visual Studio with the .NET Framework 4.8 Developer Pack and IIS Express installed, restore NuGet packages, and run the web project. The default database connection uses SQL Server Express LocalDB and is created when the application first accesses the database.
+Open `CarInsurance.sln` in Visual Studio with the ASP.NET and web development workload, .NET Framework 4.8 Developer Pack, and IIS Express installed. Restore NuGet packages, set `CarInsurance` as the startup project, and press F5 to run with IIS Express.
+
+The default database connection uses the SQL Server Express LocalDB instance named `MSSQLLocalDB`. If that instance does not exist, open a Developer Command Prompt and run `sqllocaldb create MSSQLLocalDB` followed by `sqllocaldb start MSSQLLocalDB`. Entity Framework creates the `CarInsurance` database the first time the application reads or writes quotes.

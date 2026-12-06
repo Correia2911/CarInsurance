@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarInsurance", "CarInsurance.csproj", "{8AB976A2-5AED-4DF7-8F9D-8E70275EAF59}"
+Project("{349C5851-65DF-11DA-9384-00065B846F21}") = "CarInsurance", "CarInsurance.csproj", "{8AB976A2-5AED-4DF7-8F9D-8E70275EAF59}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarInsurance.QuoteTests", "CarInsurance.QuoteTests\CarInsurance.QuoteTests.csproj", "{4298A1B7-877F-4B43-8049-496956503494}"
 EndProject
